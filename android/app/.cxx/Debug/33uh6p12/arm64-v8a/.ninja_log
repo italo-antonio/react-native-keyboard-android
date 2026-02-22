@@ -1,0 +1,25 @@
+# ninja log v5
+22	1045	1771788957515986243	RNVectorIconsSpec_autolinked_build/CMakeFiles/react_codegen_RNVectorIconsSpec.dir/react/renderer/components/RNVectorIconsSpec/Props.cpp.o	9cf5d6811736c852
+21	1016	1771788957487209267	RNVectorIconsSpec_autolinked_build/CMakeFiles/react_codegen_RNVectorIconsSpec.dir/react/renderer/components/RNVectorIconsSpec/ShadowNodes.cpp.o	fed5e46fd787e0ce
+22	940	1771788957410293471	RNVectorIconsSpec_autolinked_build/CMakeFiles/react_codegen_RNVectorIconsSpec.dir/RNVectorIconsSpec-generated.cpp.o	cfca356b4137d5cc
+38	295	1771789439582492629	build.ninja	e11f6e78fe2bb86f
+0	6	0	/Users/italobarzola/Desktop/AndroidKeyboard/android/app/.cxx/Debug/33uh6p12/arm64-v8a/CMakeFiles/cmake.verify_globs	e25f75fc2a
+22	704	1771788957173229550	RNVectorIconsSpec_autolinked_build/CMakeFiles/react_codegen_RNVectorIconsSpec.dir/react/renderer/components/RNVectorIconsSpec/States.cpp.o	d1f7938d1d9d89e1
+3	1658	1771788461055630845	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/italobarzola/Desktop/AndroidKeyboard/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o	5ffae6c60baaa739
+22	1152	1771788957619476046	CMakeFiles/appmodules.dir/OnLoad.cpp.o	fde3cb007be9c72d
+22	1623	1771788958087469023	CMakeFiles/appmodules.dir/Users/italobarzola/Desktop/AndroidKeyboard/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	d98804134a84b6e
+22	1063	1771788957533737706	RNVectorIconsSpec_autolinked_build/CMakeFiles/react_codegen_RNVectorIconsSpec.dir/react/renderer/components/RNVectorIconsSpec/ComponentDescriptors.cpp.o	13cc902be0a86428
+5	1107	1771788460507423482	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/italobarzola/Desktop/AndroidKeyboard/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o	d18fc64f40a69748
+2	1328	1771788460728072976	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/italobarzola/Desktop/AndroidKeyboard/node_modules/react-native-safe-area-context/common/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewState.cpp.o	6a9f99da55fec3b0
+4	1375	1771788460775131024	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/italobarzola/Desktop/AndroidKeyboard/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	985f84a0a44b906c
+4	1460	1771788460856131007	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/italobarzola/Desktop/AndroidKeyboard/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o	d55acc281dbab037
+4	981	1771788460381434503	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/italobarzola/Desktop/AndroidKeyboard/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o	a0df67aa17e88c50
+1	1670	1771788461069172418	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/italobarzola/Desktop/AndroidKeyboard/node_modules/react-native-safe-area-context/common/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	aabb2fd312791c0c
+1670	1715	1771788461114839751	/Users/italobarzola/Desktop/AndroidKeyboard/android/app/build/intermediates/cxx/Debug/33uh6p12/obj/arm64-v8a/libreact_codegen_safeareacontext.so	bc9de44bb8bc6204
+22	740	1771788957212312493	RNVectorIconsSpec_autolinked_build/CMakeFiles/react_codegen_RNVectorIconsSpec.dir/react/renderer/components/RNVectorIconsSpec/EventEmitters.cpp.o	f63e6b57b89d37fb
+5	777	1771788460177086473	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/italobarzola/Desktop/AndroidKeyboard/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/States.cpp.o	ab455c72ea7cc027
+1623	1783	1771788958235548754	/Users/italobarzola/Desktop/AndroidKeyboard/android/app/build/intermediates/cxx/Debug/33uh6p12/obj/arm64-v8a/libappmodules.so	2f8867ec99824ed4
+0	7	0	/Users/italobarzola/Desktop/AndroidKeyboard/android/app/.cxx/Debug/33uh6p12/arm64-v8a/CMakeFiles/cmake.verify_globs	e25f75fc2a
+3	876	1771789440482906909	CMakeFiles/appmodules.dir/OnLoad.cpp.o	fde3cb007be9c72d
+3	1373	1771789440975933344	CMakeFiles/appmodules.dir/Users/italobarzola/Desktop/AndroidKeyboard/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	d98804134a84b6e
+1373	1409	1771789441015120913	/Users/italobarzola/Desktop/AndroidKeyboard/android/app/build/intermediates/cxx/Debug/33uh6p12/obj/arm64-v8a/libappmodules.so	2f8867ec99824ed4
